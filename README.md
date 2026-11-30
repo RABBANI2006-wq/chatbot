@@ -2,7 +2,7 @@
 
 An AI chat application built around three backend problems that simple chatbots ignore: **context management**, **conversation state handling** and **scalable request processing**. A React workspace shows all three working live.
 
-![Relay chat workspace](docs/screenshot.png)
+
 
 ## Highlights
 
